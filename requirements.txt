@@ -1,0 +1,6 @@
+gradio
+langchain
+langchain-openai
+langchain-weaviate
+langgraph
+weaviate-client

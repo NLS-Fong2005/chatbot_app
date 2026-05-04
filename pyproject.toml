@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ChatbotApp"
+version = "0.1.0"
+description = "A gradio mockup to explore Ragas and Reranking"
+dynamic = ["dependencies"]
+requires-python = ">=3.14.3"
+
+[project.scripts]
+chatbot-app = "chatbot_app.main:main"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
